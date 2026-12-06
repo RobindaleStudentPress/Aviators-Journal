@@ -1588,3 +1588,13 @@ footer {
         max-width: 100%;
     }
 }
+.article-content ul {
+    list-style-type: disc;
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.article-content li {
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
