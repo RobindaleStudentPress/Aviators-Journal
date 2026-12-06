@@ -197,8 +197,71 @@ const articles = [
             </p>
 
              `
-    }
+    },
+    {    
+       id: "lead-bombs-in-iowa",
+        title: "Lead bombs in Iowa",
+        category: "Current events",
+        type: "Current · Events",
+        author: "Camila Garcia",
+        date: "December 2026",
+        image: "https://sustainability.stanford.edu/wp-content/uploads/sites/11/2026/10/Crops_IndustryPollution_TT3AiStock.avif",
+        description: "A reflection on gratitude and why it should extend beyond Thanksgiving.",
+        publishedAt: "2026-12-2",
+        content: `
+            <p>
+                I’m sure we’ve heard about the lead bombs in Iowa. Maybe we’ve looked into it with interest but at the end of the day we don’t really care because there’s no way the government would do something so foolish, plus we’re safe at home; in Texas. I’m here to tell you that’s not the case.  
+            </p>
 
-    
+            <p>
+                To start off with, why are there lead bombs in Iowa? These bombs are barrels of lead Azide. Lead Azide is a very sensitive primary explosive utilized in detonators to ignite larger explosives. It is toxic and dangerous because as the name states, it contains lead. As I had mentioned before, it is sensitive and could cause an explosion if a small shock, friction, heat, or static discharge were to disturb it. 
+            </p>
+
+            <p>
+                These barrels over the past, roughly twenty years, have started degrading due to the government’s negligence. Perhaps if the government had acted sooner, there could have been a safer way to dispose of the barrels rather than detonating them and causing more harm than good. The Army who detonated the lead bombs could have alternatively done many things like; move the Lead Azide, or use chemicals to dissolve the explosives.  
+            </p>
+
+            <p>
+                The community pleaded for the army to go about things a different way, environmental activists and local politicians spoke out warning the army of the dangers such as; toxic lead exposure, the contamination of soil and water that will have long term effects on food safety and public health, and how the general population wouldn’t even be aware about what was going on seeing as there was insufficient notice on the matter. How could that be about something so important? Iowa contributes a lot in terms of agriculture. Its top crops are corn, soybeans, hay, and oats. Just to give you an idea about why corn is so specific, Iowa is the largest producer of corn in all the United States! These crops which are all over the country are going to be affected due to the lead exposure.  
+            </p>
+            <p>
+                Being exposed to lead is obviously dangerous, especially so for children younger than the age of six. Since they’re still developing lead exposure can affect how their body grows and how their brain develops.  To be specific these are the effects (for children): 
+            </p>
+            <ul>
+  <li>Developmental delay.</li>
+  <li>Learning difficulties.</li>
+  <li>Irritability.</li>
+  <li>Loss of appetite.</li>
+  <li>Weight loss.</li>
+  <li>Sluggishness and fatigue.</li>
+  <li>Abdominal pain.</li>
+  <li>Vomiting.</li>
+  <li>Constipation.</li>
+  <li>Hearing loss.</li>
+  <li>Seizures.</li>
+</ul>
+<p>In adults, the effects are the following:</p>
+
+<ul>
+  <li>High blood pressure.</li>
+  <li>Joint and muscle pain.</li>
+  <li>Difficulties with memory or concentration.</li>
+  <li>Headache.</li>
+  <li>Abdominal pain.</li>
+  <li>Mood disorders.</li>
+  <li>Reduced sperm count and abnormal sperm.</li>
+  <li>Miscarriage, stillbirth or premature birth.</li>
+</ul>
+<p>
+Lead poisoning sounds all too familiar, no? The reason that might be is because in the mid-1960s to early/mid 1980’s Generation X had access to paint and gasoline that contained lead. That generation had stunted growth, physical health issues, and mental health problems. So, by now the government should know well what lead can do to us and why exposing it to us is a bad idea, all in all they should’ve learned their lesson by now. But clearly this shows otherwise.  
+</p>
+<p>
+So now that we know a little more about the effects of lead poisoning, it becomes all the more baffling that the army decided to detonate those barrels of lead Azide.  And they didn’t even have the dignity to tell us the truth.  The government is spreading misinformation to keep the public from becoming infuriated as they have every right to be. Trumps Environmental Protection Agency (EPA) is saying that there is absolutely zero lead detected, 0.0 in their exact words. Despite the fact that independent scientists believe otherwise. Even though we all saw that giant plume when the bombs went off in the news (at least those of us who watched it). The giant plume of lead could have avoided the monitors that were supposed to detect it and saying that no lead whatsoever was detected is so misleading!  
+</p>
+<p>
+The government is poisoning us, and we are helpless to it.  
+</p>
+             `
+    }
 ];
 console.log("Articles loaded:", articles);
