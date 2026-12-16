@@ -264,17 +264,14 @@ The government is poisoning us, and we are helpless to it.
              `
     },
     {
-        id: "The Romanticization of Love How Media Reengineered Humanity’s Understanding of Intimacy, Connection, and Fulfillment",
-        title: "The Romanticization of Love How Media Reengineered Humanity’s Understanding of Intimacy, Connection, and Fulfillment",
+        id: "the-Illusion-of-Love",
+        title: "The Illusion of Love",
         category: "Media",
         type: "Philosphy · Introspection",
         author: "Adrian Yzaguirre",
         date: "November 2026",
-
-        image: "",
-
-        description:
-            "An introspection on how people's understanding of love has changed",
+        image: "https://images.unsplash.com/photo-1563196638-8c9457546e5f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        description:"An introspection on how people's understanding of love has changed",
         publishedAt: "2026-11-18",
 
         content: `
