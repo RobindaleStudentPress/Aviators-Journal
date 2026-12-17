@@ -365,8 +365,8 @@ And perhaps the question we should ultimately be asking is not whether we have f
         type: "sports · Interview",
         author: "Adrian Yzaguirre",
         date: "December 2026",
-        image: "images/image (7).jpg",
-        description:"An introspection on how people's understanding of love has changed",
+        image: "images/Image (7).jpg",
+        description: "After facing Idea Frontier, JV and varsity basketball players reflect on team communication, game performance, and their goals for the rest of the season.",
         publishedAt: "2026-12-16",
         content: `
 
