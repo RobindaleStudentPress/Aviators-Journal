@@ -315,69 +315,90 @@ async function loadGallery() {
     albumsContainer.innerHTML = "";
 
     // Generate album cards
-    for (const [albumId, album] of albums) {
+    
+// Generate editorial album cards
+for (const [albumId, album] of albums) {
 
-        const coverPhoto = album.photos[0];
+    const coverPhoto = album.photos[0];
 
-        const { data, error: storageError } = await supabase
-            .storage
-            .from("sports-photos")
-            .createSignedUrl(coverPhoto.storage_path, 3600);
+    const { data, error: storageError } = await supabase
+        .storage
+        .from("sports-photos")
+        .createSignedUrl(coverPhoto.storage_path, 3600);
 
-        if (storageError) {
-            console.error(storageError);
-            continue;
-        }
-
-        const card = document.createElement("article");
-        card.className = "gallery-card album-card";
-        card.setAttribute("role", "button");
-        card.setAttribute("tabindex", "0");
-
-        const image = document.createElement("img");
-        image.src = data.signedUrl;
-        image.alt = album.info.title || "Sports album";
-
-        const content = document.createElement("div");
-        content.className = "gallery-card-content";
-
-        const title = document.createElement("h3");
-        title.textContent =
-            `${album.info.sports?.name || "Sports"} — ${album.info.title}`;
-
-        const date = document.createElement("p");
-        date.className = "gallery-date";
-        date.textContent = formatDate(album.info.event_date);
-
-        const description = document.createElement("p");
-        description.className = "gallery-caption";
-        description.textContent =
-            album.info.description || "";
-
-        const link = document.createElement("span");
-        link.className = "gallery-link";
-        link.textContent =
-            `View Gallery (${album.photos.length} Photos) →`;
-
-        content.append(title, date, description, link);
-        card.append(image, content);
-
-        // Open selected album
-        function openAlbum() {
-            window.location.hash = "sports-album-" + albumId;
-        }
-
-        card.addEventListener("click", openAlbum);
-
-        card.addEventListener("keydown", event => {
-            if (event.key === "Enter" || event.key === " ") {
-                event.preventDefault();
-                openAlbum();
-            }
-        });
-
-        albumsContainer.appendChild(card);
+    if (storageError) {
+        console.error(storageError);
+        continue;
     }
+
+    const card = document.createElement("article");
+    card.className = "gallery-card album-card sports-album-card";
+    card.setAttribute("role", "button");
+    card.setAttribute("tabindex", "0");
+
+    const cover = document.createElement("div");
+    cover.className = "sports-album-cover";
+
+    const image = document.createElement("img");
+    image.src = data.signedUrl;
+    image.alt = album.info.title || "Sports album";
+    image.loading = "lazy";
+
+    const photoCount = document.createElement("span");
+    photoCount.className = "sports-album-count";
+    photoCount.textContent =
+        `${String(album.photos.length).padStart(2, "0")} PHOTOS`;
+
+    cover.append(image, photoCount);
+
+    const content = document.createElement("div");
+    content.className = "sports-album-content";
+
+    const category = document.createElement("p");
+    category.className = "sports-album-category";
+    category.textContent = album.info.sports?.name || "SPORTS";
+
+    const title = document.createElement("h3");
+    title.className = "sports-album-title";
+    title.textContent = album.info.title || "Untitled Album";
+
+    const date = document.createElement("p");
+    date.className = "sports-album-date";
+    date.textContent = formatDate(album.info.event_date);
+
+    const description = document.createElement("p");
+    description.className = "sports-album-description";
+    description.textContent =
+        album.info.description || "A collection of moments from the season.";
+
+    const link = document.createElement("span");
+    link.className = "sports-album-link";
+    link.textContent = "EXPLORE ALBUM";
+
+    const arrow = document.createElement("span");
+    arrow.className = "sports-album-arrow";
+    arrow.textContent = "→";
+
+    link.appendChild(arrow);
+    content.append(category, title, date, description, link);
+    card.append(cover, content);
+
+    function openAlbum() {
+        window.location.hash = "sports-album-" + albumId;
+    }
+
+    card.addEventListener("click", openAlbum);
+
+    card.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openAlbum();
+        }
+    });
+
+    albumsContainer.appendChild(card);
+}
+
 }
 
 // Initialize gallery and album routes
