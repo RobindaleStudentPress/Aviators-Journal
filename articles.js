@@ -357,8 +357,68 @@ And perhaps the question we should ultimately be asking is not whether we have f
                 After all, what good is learning to recognize the perfect representation of love if, in the process, we become unable to recognize the imperfect reality of being loved?
             </p>
         `
-    }
+    },
+    {
+        id: "post-game-interview",
+        title: "Post-game Interview",
+        category: "Sports",
+        type: "sports · Interview",
+        author: "Adrian Yzaguirre",
+        date: "December 2026",
+        image: "images/image (7).jpg",
+        description:"An introspection on how people's understanding of love has changed",
+        publishedAt: "2026-12-16",
+        content: `
 
+            <p>
+                Our aviator basketball team had the opportunity to play against Idea Frontier on Tuesday, December 15.  Both the junior varsity and varsity teams went against Frontier's chargers. I had the opportunity to interview Alexis Casas, who is on the jv team, and Alexis Perez, who is on the varsity team.  
+            </p>
+
+            <h2>Alexis Casas</h2>
+
+            <p>
+                Q: What do you think you should have done differently during the game? 
+
+            </p>
+            <p>
+                A: "I should have communicated better with my teammates in the first quarter like I did in the second quarter. We ended up playing better as a team which made our score improve" 
+            </p>
+            <p>
+            Q: How would you describe the dynamics in your team? 
+            </p>
+            <p>
+                A: Because it's the beginning of the season, I still feel like I need to work on my communication skills to help contribute to the team as a whole.  
+            </p>
+            <p>
+            Q: What are you hoping for this season and why? 
+            </p>
+            <p>
+            A: I hope we get a good win streak ratio from wins to losses and overall, just have a good time and make memories with my teammates 
+            </p>
+            <h2>Alexis Perez</h2>
+            <p>
+            Q: After Tuesday's game, what is a detail you noticed that helped push your team's score forward? 
+            </p>
+            <p>
+            A: One thing that helped us score in the first quarter was our defense. The only thing we need to work on is our offense. I feel like we have a bunch of scorers and overall, our team is solid. 
+            </p>
+            <p>
+            Q: How would you describe the energy during practice and the energy while actually playing against an opponent? 
+            </p>
+            <p>
+            A: During practice, we usually go against the seniors since they have more experience, and it's easier because we already know their usual moves. However, during a game, being on the court intimidates us and makes us a bit nervous.  
+            </p>
+            <p>
+            Q: What do you hope to do in future games? 
+            </p>
+            <p>
+            A: I hope to get a better offense because I'm not used to playing point guard on the court and I need to work on having good communication with my teammates.  
+            </p>
+
+        `
+    },
+    
+    
 ];
 
 console.log("Articles loaded:", articles);
