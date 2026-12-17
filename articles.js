@@ -363,7 +363,7 @@ And perhaps the question we should ultimately be asking is not whether we have f
         title: "Post-game Interview",
         category: "Sports",
         type: "sports · Interview",
-        author: "Adrian Yzaguirre",
+        author: "Leah R. Bolanos",
         date: "December 2026",
         image: "images/Image (7).jpg",
         description: "After facing Idea Frontier, JV and varsity basketball players reflect on team communication, game performance, and their goals for the rest of the season.",
